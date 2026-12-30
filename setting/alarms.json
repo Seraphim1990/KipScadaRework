@@ -1,0 +1,108 @@
+[
+    {
+        "alarmTxt": "Аварія кінцевиків грабарки",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "end_switch_alarm",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Грабарка забуксувала",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "graber_alarm",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварійний рівень в башні",
+        "delta": 0.3,
+        "mode": "HEATER",
+        "setPoint": 10.5,
+        "tag": "water_bast_level",
+        "type": "HYSTERESIS"
+    },
+    {
+        "alarmTxt": "Аварія осмосу",
+        "tag": "osmos_status",
+        "type": "OSMOS"
+    },
+    {
+        "alarmTxt": "Аварійний рівень сирої води",
+        "delta": 0.1,
+        "mode": "COOLER",
+        "setPoint": 1.95,
+        "tag": "dirty_water_level",
+        "type": "HYSTERESIS"
+    },
+    {
+        "alarmTxt": "Аварійний рівень осматичної води",
+        "delta": 0.1,
+        "mode": "COOLER",
+        "setPoint": 1.8,
+        "tag": "osmos_water_level",
+        "type": "HYSTERESIS"
+    },
+    {
+        "alarmTxt": "Аварія чіллера",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "chiller_Er09",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія чіллера",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "chiller_Er10",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія чіллера",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "chiller_Er11",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія чіллера",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "chiller_Er15",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія чіллера",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "chiller_Er16",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія чіллера",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "chiller_Er20",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія льодогенератора",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "ice_cmp1_alarm",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія льодогенератора",
+        "logic": "EQ",
+        "setPoint": 1,
+        "tag": "ice_cmp2_alarm",
+        "type": "EQUAL"
+    },
+    {
+        "alarmTxt": "Аварія помпи води",
+        "logic": "EQ",
+        "setPoint": 2,
+        "tag": "water_pump_status",
+        "type": "EQUAL"
+    }
+]
